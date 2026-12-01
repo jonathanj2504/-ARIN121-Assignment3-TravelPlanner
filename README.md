@@ -1,10 +1,10 @@
-# ARIN121 Assignment 3 — AI Travel Planner
+ARIN121 Assignment 3 — AI Travel Planner
 
-## Overview
+Overview
 
 This AI travel planner helps travellers create personalized itineraries and compare travel destinations based on their budget, interests, and preferences.
 
-## Features
+Features
 
 - Personalized day-by-day itineraries
 - Budget-conscious food recommendations
@@ -15,7 +15,7 @@ This AI travel planner helps travellers create personalized itineraries and comp
 - Multi-turn destination comparison
 - Activity switching with information retention
 
-## How to Use
+How to Use
 
 Start a conversation with the travel planner. The assistant will display a menu when no activity has been selected.
 
@@ -28,12 +28,12 @@ The destination comparison activity collects travel preferences, compares destin
 
 Users can switch activities at any time without repeating previously provided information.
 
-## Testing
+Testing
 
 Initial testing identified issues with menu display and premature itinerary generation. The system instructions were revised to prioritize activity selection and prevent automatic switching.
 
 Retesting demonstrated successful menu display, destination comparison, activity switching, and retention of travel preferences.
 
-## Limitations
+Limitations
 
 Travel costs are estimates. Current prices, weather conditions, and attraction availability require verification.
